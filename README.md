@@ -3,4 +3,4 @@
 
 说明文档见内部README.lua
 
-支持LuaAppX、[LuaForge Studio](https://github.com/wisyh/LuaForge-Studio)编辑器
+仅支持LuaAppX、[LuaForge Studio](https://github.com/wisyh/LuaForge-Studio)编辑器
